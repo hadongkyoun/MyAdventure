@@ -1,0 +1,11 @@
+{
+  "$GMNotes":"",
+  "%Name":"AnimationNote",
+  "name":"AnimationNote",
+  "parent":{
+    "name":"Player",
+    "path":"folders/Sprites/Player.yy",
+  },
+  "resourceType":"GMNotes",
+  "resourceVersion":"2.0",
+}

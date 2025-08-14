@@ -1,0 +1,8 @@
+[ 0, 1 ] Idle Down
+[ 2,3,4,5 ] Move Down
+[ 6, 7 ] Idle Up
+[ 8, 9, 10, 11 ] Move Up
+[ 12. 13 ] Idle Left
+[ 14, 15, 16, 17 ] Move Left
+[ 18, 19 ] Idle Right
+[ 20, 21, 22, 23 ] Move Right
