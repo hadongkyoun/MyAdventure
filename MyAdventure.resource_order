@@ -1,15 +1,14 @@
 {
   "FolderOrderSettings":[
-    {"name":"Camera","order":17,"path":"folders/Camera.yy",},
-    {"name":"Intro","order":12,"path":"folders/Intro.yy",},
-    {"name":"Rooms","order":11,"path":"folders/Rooms.yy",},
-    {"name":"Sprites","order":14,"path":"folders/Sprites.yy",},
-    {"name":"Player","order":1,"path":"folders/Sprites/Player.yy",},
+    {"name":"Camera","order":1,"path":"folders/Camera.yy",},
+    {"name":"Intro","order":4,"path":"folders/Intro.yy",},
+    {"name":"Rooms","order":2,"path":"folders/Rooms.yy",},
+    {"name":"Sprites","order":3,"path":"folders/Sprites.yy",},
   ],
   "ResourceOrderSettings":[
     {"name":"AnimationNote","order":1,"path":"notes/AnimationNote/AnimationNote.yy",},
-    {"name":"Object2","order":13,"path":"objects/Object2/Object2.yy",},
-    {"name":"Player","order":6,"path":"objects/Player/Player.yy",},
-    {"name":"Sprite3","order":16,"path":"sprites/Sprite3/Sprite3.yy",},
+    {"name":"Object2","order":5,"path":"objects/Object2/Object2.yy",},
+    {"name":"Room0","order":1,"path":"rooms/Room0/Room0.yy",},
+    {"name":"Sprite3","order":6,"path":"sprites/Sprite3/Sprite3.yy",},
   ],
 }

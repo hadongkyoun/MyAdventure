@@ -30,6 +30,7 @@
     {"id":{"name":"Player","path":"objects/Player/Player.yy",},},
     {"id":{"name":"PlayerFollowCamera","path":"objects/PlayerFollowCamera/PlayerFollowCamera.yy",},},
     {"id":{"name":"Room0","path":"rooms/Room0/Room0.yy",},},
+    {"id":{"name":"RoomInit","path":"rooms/RoomInit/RoomInit.yy",},},
     {"id":{"name":"_1","path":"sprites/_1/_1.yy",},},
     {"id":{"name":"PlayerAnimSprite","path":"sprites/PlayerAnimSprite/PlayerAnimSprite.yy",},},
     {"id":{"name":"Sprite3","path":"sprites/Sprite3/Sprite3.yy",},},
@@ -37,6 +38,7 @@
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
+    {"roomId":{"name":"RoomInit","path":"rooms/RoomInit/RoomInit.yy",},},
     {"roomId":{"name":"Room0","path":"rooms/Room0/Room0.yy",},},
   ],
   "templateType":"game",

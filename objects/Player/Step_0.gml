@@ -6,8 +6,17 @@ delta_multiplier = actual_delta / target_delta;
 var xMove = keyboard_check(right_key) - keyboard_check(left_key);
 var yMove = keyboard_check(down_key)  - keyboard_check(up_key);
 
+var move_speed = normalMoveSpeed;
+
+if(xMove != 0 and yMove != 0)
+	move_speed = diagonalMoveSpeed;
+else
+	move_speed = normalMoveSpeed;
+
 var xMove_amount = xMove * move_speed *delta_multiplier;
 var yMove_amount = yMove * move_speed * delta_multiplier;
+
+
 
 // @ Check destination have collision
 if (xMove != 0 and place_meeting(x + xMove_amount, y, Object2) == false) {

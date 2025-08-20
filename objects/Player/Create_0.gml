@@ -24,7 +24,10 @@ up_key = vk_up;
 left_key = vk_left;
 down_key = vk_down;
 
-move_speed = 2;
+
+normalMoveSpeed = 2;
+diagonalMoveSpeed = normalMoveSpeed * 0.707;
+
 current_state = "";
 //image_index = 0;
 //image_speed = false;
